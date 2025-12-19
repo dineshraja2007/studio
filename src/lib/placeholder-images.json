@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "prod_1",
+      "description": "A stylish leather tote bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1760624089496-01ae68a92d58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwdG90ZXxlbnwwfHx8fDE3NjYxNTg3NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather tote"
+    },
+    {
+      "id": "prod_2",
+      "description": "A luxurious silk and cashmere scarf.",
+      "imageUrl": "https://images.unsplash.com/photo-1662624915084-061d80eec5fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaWxrJTIwc2NhcmZ8ZW58MHx8fHwxNzY2MDkwOTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk scarf"
+    },
+    {
+      "id": "prod_3",
+      "description": "A handcrafted watch with a walnut wood case.",
+      "imageUrl": "https://images.unsplash.com/photo-1615362920888-62124873f21e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b29kJTIwd2F0Y2h8ZW58MHx8fHwxNzY2MTU4NzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wood watch"
+    },
+    {
+      "id": "prod_4",
+      "description": "Minimalist silver necklace with a geometric pendant.",
+      "imageUrl": "https://images.unsplash.com/photo-1611012670415-a770b4f47c47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaWx2ZXIlMjBuZWNrbGFjZXxlbnwwfHx8fDE3NjYxNTg3NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver necklace"
+    },
+    {
+      "id": "prod_5",
+      "description": "A pair of classic aviator sunglasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1733154286760-751f2ac81335?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhdmlhdG9yJTIwc3VuZ2xhc3Nlc3xlbnwwfHx8fDE3NjYwNzkxMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aviator sunglasses"
+    },
+    {
+      "id": "prod_6",
+      "description": "A premium fountain pen with a gold nib.",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb3VudGFpbiUyMHBlbnxlbnwwfHx8fDE3NjYwNjIzNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fountain pen"
+    },
+    {
+      "id": "prod_7",
+      "description": "A comfortable and stylish wool beanie.",
+      "imageUrl": "https://images.unsplash.com/photo-1606453860825-29443dab3893?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b29sJTIwYmVhbmllfGVufDB8fHx8MTc2NjE1ODc0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wool beanie"
+    },
+    {
+      "id": "prod_8",
+      "description": "A durable canvas backpack for everyday use.",
+      "imageUrl": "https://images.unsplash.com/photo-1591534577302-1696205bb2bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FudmFzJTIwYmFja3BhY2t8ZW58MHx8fHwxNzY2MTU1NTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canvas backpack"
+    }
+  ]
 }
